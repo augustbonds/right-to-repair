@@ -1,0 +1,4 @@
+baseURL = 'https://blog.augustbonds.com/'
+locale = 'en-us'
+title = 'Augusts Repairability Blog'
+theme = 'ananke'
